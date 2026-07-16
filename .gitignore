@@ -8,3 +8,8 @@ dist/
 build/
 .env
 .DS_Store
+.claude/settings.local.json
+.codex/backups/
+.claude-session-imports/
+.claude/artifacts/
+.claude/work-log/
